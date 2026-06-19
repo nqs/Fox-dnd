@@ -1,4 +1,4 @@
-# [Campaign Name] — D&D 5e
+# Fox's Dnd Campaign — D&D 5e
 
 The DM's knowledge base for an ongoing D&D 5e campaign set in **[Setting / Region]**. This wiki holds the campaign guide, per-session deliverables, and the operating docs that drive content generation.
 

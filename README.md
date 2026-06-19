@@ -1,4 +1,4 @@
-# D&D Campaign Template
+# Fox's Dnd Campaign
 
 A reusable GitHub repo + toolchain for running a D&D 5e campaign. Clone it, fill in the placeholders, and you have a working DM workspace with:
 
