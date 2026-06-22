@@ -1,9 +1,12 @@
 # Party Roster
 
 **System:** D&D 5e (2024 PHB rules)
-**Leveling:** *[Milestone / XP]*
-**Party Size:** *[N]* PCs
-**Current Level:** *[N]*
+**Leveling:** *[Milestone / XP — TBD]*
+**Party Size:** 3 PCs
+**Current Level:** 7
+
+> [!NOTE]
+> Party basics confirmed at setup: **3 PCs, all level 7.** Character names, classes, species, and stats still to be filled in below as the players build them. The party begins in the Cinders district of Emberhold (see `geography.md`).
 
 ---
 

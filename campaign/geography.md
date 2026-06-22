@@ -2,66 +2,67 @@
 
 > [!NOTE]
 > **Source key**
-> Entries marked **(Sourcebook)** are drawn from published sourcebooks. Entries marked **(DM ADDITION)** are campaign-specific inventions not in the sourcebooks. Replace "Sourcebook" with the name of your actual reference (e.g., "CG" for Campaign Guide).
+> This setting is homebrew, so nearly everything here is a **(DM ADDITION)**. Published-sourcebook entries (if any are ever added) are marked **(CG)** for a future Campaign Guide reference.
 
 ---
 
 ## Calendar
 
-*[Describe the calendar system your setting uses. How long is a year? Are there named months? Special holidays? What year is it currently?]*
+The world keeps the old reckoning, but now counts years from the resurrection: it is the **5th year of the Wyrmreign (5 WR)**. The year has 360 days in twelve 30-day months; the months and old holidays are largely unobserved now — the only dates that matter in the Cinders are ration days and the next Arena card.
 
 ---
 
 ## Region Overview
 
-*[Name of the region / country / area where the campaign starts]*
-
-*[2–4 sentences: what does this region look like? What's the political structure? What's the mood — prosperous, embattled, frontier, decaying?]*
+**The Ashen Reach** — the scorched wasteland that was once the heartland kingdoms of Auros. Burned farmland, glassed cities, and ash-drifts stretch between the three surviving strongholds. The sky is the color of old smoke; dragons patrol the open air, so all overland travel is nocturnal, hidden, and short. The mood is besieged, rationed, and grimly enduring.
 
 ---
 
 ## Political Status
 
-*[A table of the political units in your region — nations, city-states, provinces, dales, etc.]*
-
 | Location | Status | Capital / Seat | Pop. (approx.) |
 |---|---|---|---|
-| *[Region A]* | *[Free / Occupied / Kingdom / etc.]* | *[City]* | *[Number]* |
-| *[Region B]* | | | |
+| **Emberhold** | Free city under martial law (Wardens) | The Cinderkeep | ~40,000 (swollen with refugees) |
+| **Saltspire** | Free city, mercantile council | The Tideward | ~30,000 |
+| **Highvault** | Free city, fortified holdfast | The Deepgate | ~25,000 |
+| **The Ashen Reach** | Contested / Dominion-patrolled waste | — (no settled rule) | sparse — scavengers, the lost |
 
 ---
 
 ## Key Locations
 
-### [Starting Town / City]
+### Emberhold — the Starting City *(DM ADDITION)*
 
-*[Name and brief description: what kind of settlement is it? What's the social character?]*
+Emberhold is built inside and around the caldera of a dormant volcano, its districts terraced down black-stone walls and threaded with vents of geothermal heat and choking ash. The constant updrafts of hot, ash-laden air make the airspace above the city murderous for dragons — the reason it still stands. It is overcrowded, smoke-stained, and stratified: the Wardens and old families hold the high terraces near the **Cinderkeep**; the poor are pushed down into the hot, foul lower rings.
 
 **Key sites:**
-- *[Site name]* — *[1-sentence description]*
-- *[Site name]* — *[1-sentence description]*
+- **The Cinderkeep** — the high fortress-seat of the Emberhold Wardens, ringed by the only clean air in the city.
+- **The Cinders** — the lowest district and the party's home (see below).
+- **The Ashgates** — the sealed lower tunnels and smuggling routes out into the Ashen Reach.
 
-**Who's in charge:** *[Ruler / governing body]*
+**Who's in charge:** The **Emberhold Wardens**, a military council ruling under martial law. In the Cinders, real authority belongs to the **Ashguild**.
 
-**What people are talking about:** *[Local rumor or concern that can feed session hooks]*
-
----
-
-### [Dungeon / Wilderness Site]
-
-*[Name and brief description: what is this place? What's its history?]*
-
-**Current situation:** *[What's happening here right now that makes it dangerous or interesting?]*
-
-**Connections:** *[How does this site connect to the main setting — which factions care about it, what's the strategic value?]*
+**What people are talking about:** The overdue Saltspire caravan, the rising Black Market price of steel, and the Warden patrol that vanished in the lower Cinders.
 
 ---
 
-### [Region / Wilderness Area]
+### The Cinders — the Starting District *(DM ADDITION)*
 
-*[Name and brief description: what kind of terrain? Who or what lives here?]*
+The slum at the bottom of Emberhold's caldera: hot, ash-choked, lawless, and packed with refugees who arrived with nothing. The Wardens rarely come down here; the **Ashguild** runs it. This is where the party lives and where Session 1 begins. Its three landmarks are the spine of daily life:
 
-**Travel:** *[How long to reach from the starting area? What hazards on the road?]*
+- **The Black Market** — the Cinders' sprawling illicit bazaar, the only reliable source of steel, salt, medicine, and contraband in Emberhold. Ashguild-controlled; everything has a price and a price behind the price.
+- **The Arena (the Cinderpit)** — a repurposed magma vent turned fighting pit. Blood sport, gambling, and the fastest way for a nobody to make coin or a name. Ashguild-run, Warden-tolerated as a pressure valve.
+- **Grimbos' Shop of Goods** — a cluttered general-goods and oddments shop wedged into the market's edge. Grimbos buys, sells, and *knows things*; for many in the Cinders he's the closest thing to a fixer they trust.
+
+**Current situation:** Tense. The vanished Warden patrol, the caravan shortage, and Ashguild recruiting have the district on edge.
+
+---
+
+### The Ashen Reach — the Wastes Between *(DM ADDITION)*
+
+The burned country separating the three cities. Glassed ruins, ash-dunes, and the bones of dragons and armies. Enthralled dragons patrol from above by day; ash-haunts and scavengers haunt it by night.
+
+**Travel:** Crossing the Reach is a smuggler's run — nocturnal, guided, and deadly. Weeks on foot between cities, longer if a Crowned general's flight is active in the sector.
 
 ---
 
@@ -69,15 +70,17 @@
 
 | From | To | Distance | Travel Time (on foot) | Hazards |
 |---|---|---|---|---|
-| *[Location A]* | *[Location B]* | *[miles/leagues]* | *[days]* | *[e.g., bandit road, forest, open plains]* |
+| Emberhold | Saltspire | ~250 mi | ~12–16 nights (smuggler routes) | Dragon patrols, ash-storms, raiders |
+| Emberhold | Highvault | ~300 mi | ~16–20 nights | Mountain passes, white-drake flights |
+| Saltspire | Highvault | ~400 mi | ~20+ nights | Coast then highlands; Drowned Crown's blockade |
 
 ---
 
 ## DM Additions
 
-*[New locations, dungeon sites, or regional details invented for this campaign that aren't in the sourcebooks. Tag each `(DM ADDITION)` and note the session it was introduced.]*
+*New locations introduced in play go here, tagged `(DM ADDITION)` with the session that introduced them.*
 
 <!-- Example:
-### The Collapsed Watchtower (DM ADDITION)
-Session 001. A ruined guardpost two miles east of [starting town], now occupied by a goblin warband. The party cleared it in S001; structural damage means it can't be reoccupied without repairs. Source: invented for campaign; consistent with regional geography described in [sourcebook p. XX].
+### The Vanished Patrol's Last Post (DM ADDITION)
+Session 001. A collapsed guard-niche in the lower Cinders where the missing Warden patrol was last seen. Source: invented for campaign.
 -->
